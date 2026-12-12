@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/36269008/README.md)# Clinic Patient Assistant (RAG)
+# Clinic Patient Assistant (RAG)
 
 A compact retrieval-augmented generation pipeline that answers patient questions from a clinic's policy document and declines questions the document does not cover. Written from first principles, with no RAG framework, so that each stage (extraction, chunking, embedding, retrieval, grounded prompting) is explicit and easy to inspect.
 
